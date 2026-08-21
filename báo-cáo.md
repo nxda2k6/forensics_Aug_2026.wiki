@@ -19,3 +19,4 @@ Capture kéo dài 0,713 giây, gồm 33.920 byte. Có 63 gói TLS 1.2 và 37 gó
 4. Kết luận
 
 Môi trường mạng hoạt động và trao đổi HTTPS bình thường trong thời điểm khảo sát. TLS bảo vệ nội dung ứng dụng. Để phân tích đầy đủ DNS, bắt tay TCP và TLS, cần bắt gói lâu hơn và lưu trực tiếp thành tệp PCAPNG.
+
